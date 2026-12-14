@@ -16,7 +16,7 @@ I’m a fourth-year student at the University of Information Technology (UIT), Y
 
 My projects include Python/FastAPI services, TypeScript/React interfaces, C++/Arduino control, Linux monitoring, REST APIs, Docker Compose, SQL storage and automated tests. I also work with Java and continue building my cybersecurity and software-engineering skills through practical projects.
 
-The project READMEs now link to architecture, design decisions, development history and known security limitations. My portfolio includes five project case studies and four browser simulations built from fictional fixtures. Those simulations explain the workflows; they are not live security systems, medical services or physical hardware tests.
+Selected repositories include architecture notes, design decisions, development history and known limitations. My portfolio includes five project case studies and four browser simulations built from fictional fixtures. The simulations explain workflows; they are not live security systems, medical services or physical hardware tests.
 
 ## Education and qualifications
 
